@@ -1,0 +1,20 @@
+- generic [active] [box=0,0,1200,0]:
+  - generic [box=0,0,1200,0]:
+    - generic [box=0,0,1200,762]:
+      - generic [box=32,28,158,22]:
+        - text: ✳ EXHIBIT
+        - strong [box=144,28,46,22]: "2026"
+      - generic [box=1040,25,130,44]:
+        - generic [box=1073,35,82,24]:
+          - generic [box=1073,35,82,9]: NOW EXPLORING
+          - generic [box=1073,47,82,12]: THE ATRIUM
+      - generic [box=30,716,280,22]:
+        - generic [box=30,716,177,22]:
+          - generic [box=30,716,23,22]: W
+          - generic [box=55,716,21,22]: A
+          - generic [box=79,716,21,22]: S
+          - generic [box=101,716,21,22]: D
+          - text: or arrows MOVE
+        - generic [box=227,716,83,22]:
+          - generic [box=227,716,21,22]: E
+          - text: INTERACT

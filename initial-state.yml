@@ -1,0 +1,17 @@
+- generic [ref=f1e3] [box=0,0,1200,762]:
+  - generic [ref=f1e4] [box=84,118,485,525]:
+    - generic [ref=f1e5] [box=84,118,485,23]: ✳ A LITTLE WORLD WITH BIG STORIES
+    - heading "EXHIBIT 2026 ✦" [level=1] [ref=f1e6] [box=84,171,485,173]:
+      - text: EXHIBIT
+      - generic [ref=f1e7] [box=95,258,473,87]: "2026"
+      - generic [ref=f1e8] [box=579,201,14,32]: ✦
+    - paragraph [ref=f1e9] [box=84,369,485,28]: A Living Interactive Museum
+    - paragraph [ref=f1e11] [box=84,447,485,48]: A year of ideas, people, and possibilities.Come on in and look around.
+    - button "BEGIN YOUR JOURNEY ↗" [ref=f1e12] [cursor=pointer] [box=84,529,235,48]:
+      - text: BEGIN YOUR JOURNEY
+      - generic [ref=f1e13] [box=279,547,18,10]: ↗
+    - paragraph [ref=f1e14] [box=84,624,485,11]: A LITTLE UNIVERSE BY B DONALD HARRIS ✳ EST. 2026
+  - generic [ref=f1e15] [box=998,568,128,128]:
+    - generic [ref=f1e16] [box=1022,610,49,37]: COMEON IN
+    - generic [ref=f1e18] [box=1072,622,30,31]: ↗
+  - generic [ref=f1e19] [box=1165,30,11,257]: AN INTERACTIVE EXPERIENCE / VOL. 01

@@ -1,0 +1,31 @@
+- generic [ref=f1e20] [box=0,0,1200,762]:
+  - generic [ref=f1e21] [box=84,117,590,529]:
+    - generic [ref=f1e22] [box=84,117,590,23]: ✳ FIRST THINGS FIRST
+    - heading [level=2] [ref=f1e23] [box=84,160,590,118]:
+      - text: Who's exploring
+      - emphasis [ref=f1e24] [box=84,213,242,68]: with us?
+    - paragraph [ref=f1e25] [box=84,297,590,24]: Pick your museum companion. There's a whole world waiting.
+    - generic [ref=f1e26] [box=84,347,590,185]:
+      - button "✳ • • Sunny THE DAYDREAMER" [pressed] [ref=f1e27] [cursor=pointer] [box=84,347,150,185]:
+        - generic [ref=f1e28] [box=210,357,12,19]: ✳
+        - generic [ref=f1e29] [box=96,354,126,118]: • •
+        - strong [ref=f1e33] [box=96,481,126,21]: Sunny
+        - generic [ref=f1e34] [box=96,504,126,9]: THE DAYDREAMER
+      - button "○ • • Indigo THE EXPLORER" [ref=f1e35] [cursor=pointer] [box=246,347,150,185]:
+        - generic [ref=f1e36] [box=375,357,9,19]: ○
+        - generic [ref=f1e37] [box=258,354,126,118]: • •
+        - strong [ref=f1e41] [box=258,481,126,21]: Indigo
+        - generic [ref=f1e42] [box=258,504,126,9]: THE EXPLORER
+      - button "○ • • Clover THE MAKER" [ref=f1e43] [cursor=pointer] [box=408,347,150,185]:
+        - generic [ref=f1e44] [box=537,357,9,19]: ○
+        - generic [ref=f1e45] [box=420,354,126,118]: • •
+        - strong [ref=f1e49] [box=420,481,126,21]: Clover
+        - generic [ref=f1e50] [box=420,504,126,9]: THE MAKER
+    - button "LET'S EXPLORE ↗" [ref=f1e51] [cursor=pointer] [box=84,556,235,48]:
+      - text: LET'S EXPLORE
+      - generic [ref=f1e52] [box=279,574,18,10]: ↗
+    - button "← Back to the beginning" [ref=f1e53] [cursor=pointer] [box=84,617,122,28]
+  - generic [ref=f1e54] [box=997,641,143,53]:
+    - text: YOUR ADVENTURE
+    - strong [ref=f1e55] [box=997,665,128,23]: YOUR WAY.
+    - text: ✳
