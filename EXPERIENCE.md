@@ -20,7 +20,7 @@ Explore from an elevated three-quarter view. On the first visit to each gallery,
 | The Movement | NotableBIT, BIT Voices Podcast, BitVoices Network |
 | [The Voice](assets/reference/voice/README.md) | Essays, Articles, Social Posts, YouTube |
 | [The Evolution](assets/reference/evolution/README.md) | BuildTrace, HindSite |
-| The Challenge | /dev/color, Gates Foundation AI Datathon |
+| [The Challenge](assets/reference/challenge/README.md) | /dev/color, Gates Foundation AI Datathon |
 | The Laboratory | Builder Garage, Builder Garage TestBed, ThingAmaJig |
 
 ## Cinematic direction
