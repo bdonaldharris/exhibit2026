@@ -33,7 +33,7 @@ Choose one accessory per visitor. Find the indicated node using getObjectByName 
 | [Dog](accessories/dog.glb) | CompanionSocket | Idle with wagging tail, Walk |
 | [Bird](accessories/bird.glb) | ShoulderSocket | Perch, Fly |
 
-The game controls clip changes and movement. For side switching, move the dog around the player while idle. For flight, move the bird out to the side and upwards while playing Fly, then return it to the shoulder for Perch. Those transitions are not baked into the models.
+The game controls clip changes and movement. Widget walks when the visitor walks and wags his tail at rest. When switching sides at rest, walk Widget behind the visitor. Move only the dog relative to the socket. Keep the visitor’s position and facing unchanged. For flight, move Pixel the bird out to the side and upwards while playing Fly, then return it to the shoulder for Perch. Those transitions are not baked into the models.
 
 ## Yo-yo motion
 
