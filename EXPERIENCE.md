@@ -18,7 +18,7 @@ Explore from an elevated three-quarter view. On the first visit to each gallery,
 | Room | Contents |
 | --- | --- |
 | The Movement | NotableBIT, BIT Voices Podcast, BitVoices Network |
-| The Voice | Essays, Articles, Social Posts, YouTube |
+| [The Voice](assets/reference/voice/README.md) | Essays, Articles, Social Posts, YouTube |
 | The Evolution | BuildTrace, HindSite |
 | The Challenge | /dev/color, Gates Foundation AI Datathon |
 | The Laboratory | Builder Garage, Builder Garage TestBed, ThingAmaJig |
