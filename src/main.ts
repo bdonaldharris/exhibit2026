@@ -55,7 +55,7 @@ const renderer = new THREE.WebGLRenderer({ antialias: true });
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.shadowMap.enabled = true;
-renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.type = THREE.PCFShadowMap;
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.15;
@@ -217,6 +217,8 @@ for (const x of [-7.3, -6.7, -6.1, -5.5, 5.5, 6.1, 6.7, 7.3]) {
 }
 label(studio, 'BIT VOICES', 0, 4.2, -5.46, 5, 0.75, '#354c56', '#f8e9ca', 110);
 label(studio, '●  ON AIR', 0, 3.25, -5.45, 2.15, 0.5, '#d95849', '#fff5df', 100);
+const recordingLight = new THREE.PointLight(0xff795a, 8, 5);
+recordingLight.position.set(0, 3.2, -4.8); studio.add(recordingLight);
 for (const x of [-3.6, 3.6]) {
   box(studio, x, 2.3, -5.38, 1.6, 1.7, 0.18, materials.wood);
   box(studio, x, 2.3, -5.26, 1.35, 1.45, 0.08, materials.cream);
@@ -233,6 +235,10 @@ for (const x of [-1.4, 1.4]) {
   box(studio, x * 2.6, 1, -4.2, 0.85, 1.3, 0.65, materials.black);
   sphere(studio, x * 2.6, 1.05, -3.86, 0.26, materials.teal, 1, 1, 0.15);
 }
+const headphones = new THREE.Mesh(new THREE.TorusGeometry(0.25, 0.045, 8, 24, Math.PI), materials.black);
+headphones.position.set(2.15, 1.22, -2.35); headphones.rotation.x = -Math.PI / 2; studio.add(headphones);
+sphere(studio, 1.9, 1.25, -2.35, 0.09, materials.black);
+sphere(studio, 2.4, 1.25, -2.35, 0.09, materials.black);
 box(studio, 0, 1.25, -2.2, 1.15, 0.13, 0.8, materials.dark);
 for (let x = -0.4; x <= 0.4; x += 0.2) for (let z = -2.45; z <= -1.95; z += 0.22) sphere(studio, x, 1.34, z, 0.045, materials.gold);
 const meters: THREE.Mesh[] = [];
@@ -331,7 +337,8 @@ document.querySelectorAll<HTMLButtonElement>('[data-key]').forEach(button => {
 });
 el('mobile-interact').addEventListener('click', interact);
 
-const clock = new THREE.Clock();
+let lastFrame = performance.now();
+let time = 0;
 const cameraTarget = new THREE.Vector3();
 const lookTarget = new THREE.Vector3();
 function resize() {
@@ -344,8 +351,9 @@ window.addEventListener('resize', resize); resize();
 camera.position.set(13, 17, 23);
 function animate() {
   requestAnimationFrame(animate);
-  const dt = Math.min(clock.getDelta(), 0.05);
-  const time = clock.elapsedTime;
+  const now = performance.now();
+  const dt = Math.min((now - lastFrame) / 1000, 0.05);
+  lastFrame = now; time += dt;
   const playing = mode === 'atrium' || mode === 'studio';
   let moving = false;
   if (playing && !dialogueLines.length) {
@@ -389,10 +397,12 @@ function animate() {
   meters.forEach((meter, i) => { meter.scale.y = 0.6 + Math.abs(Math.sin(time * (3 + i * 0.3) + i)) * 2; });
   const focus = playing ? player.group.position : new THREE.Vector3(0, 0, 0);
   const targetPosition = mode === 'studio'
-    ? new THREE.Vector3(focus.x * 0.35, 8, focus.z * 0.25 + 18)
+    ? new THREE.Vector3(focus.x * 0.15, 8, focus.z * 0.25 + 18)
     : new THREE.Vector3(focus.x * 0.55 + 10, 16, focus.z * 0.55 + 18);
   camera.position.lerp(targetPosition, 1 - Math.exp(-dt * 2));
-  cameraTarget.set(focus.x * (mode === 'studio' ? 0.35 : 0.55), 0.8, focus.z * (mode === 'studio' ? 0.25 : 0.55));
+  camera.zoom = THREE.MathUtils.lerp(camera.zoom, mode === 'studio' ? 1.35 : 1, 1 - Math.exp(-dt * 2));
+  camera.updateProjectionMatrix();
+  cameraTarget.set(focus.x * (mode === 'studio' ? 0.15 : 0.55), 0.8, focus.z * (mode === 'studio' ? 0.25 : 0.55));
   lookTarget.lerp(cameraTarget, 1 - Math.exp(-dt * 3));
   camera.lookAt(lookTarget);
   renderer.render(scene, camera);
