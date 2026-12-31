@@ -320,6 +320,7 @@ function interact() {
   nearby?.action();
 }
 window.addEventListener('keydown', event => {
+  if ((event.key === ' ' || event.key === 'Enter') && event.target instanceof HTMLElement && event.target.closest('button')) return;
   if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', ' ', 'Enter'].includes(event.key)) event.preventDefault();
   if (event.repeat && ['e', 'Enter', 'Escape'].includes(event.key)) return;
   if (event.key === 'Escape') { if (dialogueLines.length) closeDialogue(); return; }
@@ -330,10 +331,16 @@ window.addEventListener('keyup', event => keys.delete(event.key.toLowerCase()));
 window.addEventListener('blur', () => keys.clear());
 document.querySelectorAll<HTMLButtonElement>('[data-key]').forEach(button => {
   const key = button.dataset.key!.toLowerCase();
-  button.addEventListener('pointerdown', event => { event.preventDefault(); button.setPointerCapture(event.pointerId); keys.add(key); });
+  button.addEventListener('pointerdown', event => { button.setPointerCapture(event.pointerId); keys.add(key); });
   button.addEventListener('pointerup', () => keys.delete(key));
   button.addEventListener('pointercancel', () => keys.delete(key));
   button.addEventListener('lostpointercapture', () => keys.delete(key));
+  button.addEventListener('click', event => {
+    if (event.detail === 0) {
+      keys.add(key);
+      window.setTimeout(() => keys.delete(key), 120);
+    }
+  });
 });
 el('mobile-interact').addEventListener('click', interact);
 
@@ -396,14 +403,18 @@ function animate() {
   sculpture.rotation.y += dt * 0.5; sculpture.rotation.z = Math.sin(time * 0.8) * 0.12;
   meters.forEach((meter, i) => { meter.scale.y = 0.6 + Math.abs(Math.sin(time * (3 + i * 0.3) + i)) * 2; });
   const focus = playing ? player.group.position : new THREE.Vector3(0, 0, 0);
+  const portrait = window.innerHeight > window.innerWidth;
+  const focusX = portrait ? focus.x : focus.x * (mode === 'studio' ? 0.15 : 0.55);
+  const focusZ = portrait ? focus.z : focus.z * (mode === 'studio' ? 0.25 : 0.55);
   const targetPosition = mode === 'studio'
-    ? new THREE.Vector3(focus.x * 0.15, 8, focus.z * 0.25 + 18)
-    : new THREE.Vector3(focus.x * 0.55 + 10, 16, focus.z * 0.55 + 18);
-  camera.position.lerp(targetPosition, 1 - Math.exp(-dt * 2));
+    ? new THREE.Vector3(focusX, 8, focusZ + 18)
+    : new THREE.Vector3(focusX + 10, 16, focusZ + 18);
+  const followRate = portrait ? 8 : 2;
+  camera.position.lerp(targetPosition, 1 - Math.exp(-dt * followRate));
   camera.zoom = THREE.MathUtils.lerp(camera.zoom, mode === 'studio' ? 1.35 : 1, 1 - Math.exp(-dt * 2));
   camera.updateProjectionMatrix();
-  cameraTarget.set(focus.x * (mode === 'studio' ? 0.15 : 0.55), 0.8, focus.z * (mode === 'studio' ? 0.25 : 0.55));
-  lookTarget.lerp(cameraTarget, 1 - Math.exp(-dt * 3));
+  cameraTarget.set(focusX, 0.8, focusZ);
+  lookTarget.lerp(cameraTarget, 1 - Math.exp(-dt * (portrait ? 8 : 3)));
   camera.lookAt(lookTarget);
   renderer.render(scene, camera);
 }
