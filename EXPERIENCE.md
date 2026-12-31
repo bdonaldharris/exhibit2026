@@ -21,7 +21,7 @@ Explore from an elevated three-quarter view. On the first visit to each gallery,
 | [The Voice](assets/reference/voice/README.md) | Essays, Articles, Social Posts, YouTube |
 | [The Evolution](assets/reference/evolution/README.md) | BuildTrace, HindSite |
 | [The Challenge](assets/reference/challenge/README.md) | /dev/color, Gates Foundation AI Datathon |
-| The Laboratory | Builder Garage, Builder Garage TestBed, ThingAmaJig |
+| [The Laboratory](assets/reference/laboratory/README.md) | Builder Garage, Builder Garage TestBed, ThingAmaJig |
 
 ## Cinematic direction
 
