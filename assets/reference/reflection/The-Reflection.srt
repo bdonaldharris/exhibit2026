@@ -1,0 +1,23 @@
+1
+00:00:00,500 --> 00:00:02,350
+[Low rumble]
+
+2
+00:00:02,550 --> 00:00:05,100
+[Stone panels slide apart]
+
+3
+00:00:05,350 --> 00:00:07,450
+[Elevator chimes and doors open]
+
+4
+00:00:08,300 --> 00:00:10,650
+[Soft mechanical hum rises]
+
+5
+00:00:10,850 --> 00:00:13,750
+[Music swells]
+
+6
+00:00:14,100 --> 00:00:16,000
+[Arrival chime]

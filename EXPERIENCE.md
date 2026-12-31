@@ -37,9 +37,9 @@ On the first return to the atrium after the fifth distinct visit, ChiB stops for
 
 > Well… there’s one more thing I want to show you.
 
-Play the 15–20 second first-person [elevator reveal](assets/reference/museum/elevator-observatory.png). Look down as the five segments pulse. A low rumble begins. The medallion opens, a cylindrical glass elevator rises and golden light spills through its doors. ChiB gestures for the visitor to enter. Ascend through the dome and see the rooftop observatory at sunset. Fade to black.
+Play the 18-second first-person [elevator reveal](assets/reference/reflection/README.md). Look down as the five segments pulse. A low rumble begins. The medallion opens, a cylindrical glass elevator rises and golden light spills through its doors. ChiB gestures for the visitor to enter. Ascend through the dome and see the rooftop observatory at sunset. Fade to black.
 
-Use the board for the environment. Frame the finished sequence in first person. Fade back into the interactive 3D observatory with ChiB beside the display. He introduces B Donald’s avatar and the lights dim. A separate fullscreen video recaps what B Donald learned across the year and thanks the visitor.
+Use the [concept board](assets/reference/museum/elevator-observatory.png) for the environment. Frame the finished sequence in first person. Fade back into the interactive 3D observatory with ChiB beside the display. He introduces B Donald’s avatar and the lights dim. A separate fullscreen video recaps what B Donald learned across the year and thanks the visitor.
 
 ## Visual references
 
