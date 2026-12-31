@@ -8,9 +8,15 @@ The GLBs are original, simplified interpretations for the museum. Load them with
 
 ## Characters
 
-Chibi B is the guide. His headphones, glasses and coffee are part of [his model](characters/chibi-b.glb).
+ChiB (pronounced “chee-B”) is the guide. His headphones, glasses and coffee are part of [his model](characters/chib.glb).
 
-Visitors are identified by color so the player can supply their own name. From left to right after Chibi B, the choices are [gold](characters/visitor-gold.glb), [coral](characters/visitor-coral.glb), [teal](characters/visitor-teal.glb) and [violet](characters/visitor-violet.glb). All five characters have looping Idle and Walk clips, with no root motion.
+Visitors are identified by color so the player can supply their own name. From left to right after ChiB, the choices are [gold](characters/visitor-gold.glb), [coral](characters/visitor-coral.glb), [teal](characters/visitor-teal.glb) and [violet](characters/visitor-violet.glb). All five characters have looping Idle and Walk clips, with no root motion.
+
+## Conversation framing
+
+Use a camera push-in for the first greeting and major story moments. Keep the visitor in the frame when space permits. For short remarks, keep the exploration camera in place and show a live close-up of ChiB next to the dialogue. Return to the previous view when the conversation ends.
+
+ChiB has four clips. Select by name. Use Walk while approaching the visitor, play Welcome once for the wave, use Talk during subsequent lines, and return to Idle between lines. The facial movement is stylized and has no audio track. The app controls camera changes and dialogue timing.
 
 ## Accessory placement
 
