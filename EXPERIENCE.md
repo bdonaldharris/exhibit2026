@@ -13,7 +13,7 @@ Keep the museum Afrocentric, whimsical and futuristic. Carry the sun motif, patt
 
 ## Five rooms, any order
 
-Explore from an elevated three-quarter view. Crossing a gallery threshold switches to a full-screen side view of the exhibit. Return to the atrium to choose another room. The room names below are working titles.
+Explore from an elevated three-quarter view. On the first visit to each gallery, follow ChiB through the doorway in a skippable 8–12 second cinematic. When it finishes or the visitor selects **Skip**, switch to the full-screen side view for interactive exploration. Revisits open directly in that view. Return to the atrium to choose another room. The room names below are working titles.
 
 | Room | Contents |
 | --- | --- |
@@ -23,17 +23,23 @@ Explore from an elevated three-quarter view. Crossing a gallery threshold switch
 | The Challenge | /dev/color, Gates Foundation AI Datathon |
 | The Laboratory | Builder Garage, Builder Garage TestBed, ThingAmaJig |
 
+## Cinematic direction
+
+[The Movement](assets/reference/movement/README.md) sets the visual style for all five gallery entrances and the elevator reveal. Use polished illustrations of ChiB in the pre-rendered sequences. Use the 3D models during gameplay.
+
+Show each cinematic fullscreen through the visitor’s eyes. Keep the visitor and accessories out of frame so one video works for every selection. ChiB leads the way, introduces the room and steps aside. Keep personalized greetings in gameplay. Restore the selected visitor and accessory when control returns.
+
 ## The reveal
 
 The first visit to each room lights its own segment of the central sun medallion. Revisits leave progress unchanged. Visiting all five rooms unlocks the ending. No individual exhibit checklist is required.
 
-On the first return to the atrium after the fifth distinct visit, ChiB stops. The five segments pulse, a low rumble begins and the camera pulls back. The medallion parts and a cylindrical glass elevator rises from the floor. Golden light spills out as the doors open.
-
-Cut in close. ChiB takes a sip of coffee. He might say something like this.
+On the first return to the atrium after the fifth distinct visit, ChiB stops for a close-up. He takes a sip of coffee.
 
 > Well… there’s one more thing I want to show you.
 
-ChiB invites the visitor inside. Transition to a rooftop observatory overlooking the city at sunset. ChiB introduces B Donald’s avatar, steps aside and the lights dim. The closing video recaps what B Donald learned across the year and thanks the visitor.
+Play the 15–20 second first-person [elevator reveal](assets/reference/museum/elevator-observatory.png). Look down as the five segments pulse. A low rumble begins. The medallion opens, a cylindrical glass elevator rises and golden light spills through its doors. ChiB gestures for the visitor to enter. Ascend through the dome and see the rooftop observatory at sunset. Fade to black.
+
+Use the board for the environment. Frame the finished sequence in first person. Fade back into the interactive 3D observatory with ChiB beside the display. He introduces B Donald’s avatar and the lights dim. A separate fullscreen video recaps what B Donald learned across the year and thanks the visitor.
 
 ## Visual references
 
@@ -44,4 +50,4 @@ ChiB invites the visitor inside. Transition to a rooftop observatory overlooking
 - [Atrium and ChiB’s entrance](assets/reference/museum/atrium.png)
 - [Models, animation clips and companion movement](assets/README.md)
 
-The boards illustrate the mood and framing. Use the five-room plan above for the door count and medallion segments. Gallery interiors, elevator and observatory artwork are still open.
+The boards illustrate the mood and framing. Use the five-room plan above for the door count and medallion segments.

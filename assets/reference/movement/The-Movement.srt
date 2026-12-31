@@ -1,0 +1,19 @@
+1
+00:00:00,250 --> 00:00:01,500
+Come on in!
+
+2
+00:00:01,550 --> 00:00:05,120
+At NotableBIT, we celebrate Black excellence in tech.
+
+3
+00:00:05,200 --> 00:00:07,100
+And when those mics go off,
+
+4
+00:00:07,150 --> 00:00:09,280
+the conversation keeps going.
+
+5
+00:00:09,400 --> 00:00:11,600
+Welcome to The Movement.
