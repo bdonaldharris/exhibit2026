@@ -4,7 +4,7 @@ A playable museum of B Donald Harris’s 2026. ChiB (chee-B) guides visitors thr
 
 ## From Start to the atrium
 
-1. **Splash.** Show the illustrated cast with a single **Start** button. Final artwork is open.
+1. **Splash.** Use the [approved splash artwork](assets/reference/splash/README.md). Place the separate **Start** button over the gold sun. Selecting it opens character selection.
 2. **Selection.** Frame the four 3D visitors against the front of the museum. Choose Gold, Coral, Teal or Violet, pick an accessory and name the visitor. Offer editable names for Widget the dog and Pixel the bird. Use the chosen names in dialogue. Skip the pet greeting for other accessories.
 3. **Arrival.** Place the visitor on the front steps. Let them walk through the doors to enter the atrium.
 4. **Welcome.** Give the visitor a moment to see the atrium. ChiB walks in with his coffee, waves and greets them. Push in for the conversation, then return to the overhead view.
