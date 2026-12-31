@@ -23,6 +23,20 @@ Explore from an elevated three-quarter view. On the first visit to each gallery,
 | [The Challenge](assets/reference/challenge/README.md) | /dev/color, Gates Foundation AI Datathon |
 | [The Laboratory](assets/reference/laboratory/README.md) | Builder Garage, Builder Garage TestBed, ThingAmaJig |
 
+## External exploration
+
+After ChiB introduces an exhibit, visitors can follow a direct link to the exhibit’s destination or to an individual artifact. Mark external links with ↗ and open them in a new tab. Preserve the visitor’s position and progress in the museum. Following links is optional and never affects completion.
+
+The first time the visitor encounters an external link, ChiB explains it once for the entire tour, whichever room they visit first.
+
+> Oh, by the way, you can actually visit these places.
+>
+> Go ahead. I'll be here when you get back.
+>
+> I've got coffee.
+
+Keep the links separate from ChiB’s dialogue.
+
 ## Cinematic direction
 
 [The Movement](assets/reference/movement/README.md) sets the visual style for all five gallery entrances and the elevator reveal. Use polished illustrations of ChiB in the pre-rendered sequences. Use the 3D models during gameplay.
