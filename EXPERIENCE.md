@@ -5,9 +5,9 @@ A playable museum of B Donald Harris’s 2026. ChiB (chee-B) guides visitors thr
 ## From Start to the atrium
 
 1. **Splash.** Use the [approved splash artwork](assets/reference/splash/README.md). Place the separate **Start** button over the gold sun. Selecting it opens character selection.
-2. **Selection.** Frame the four 3D visitors against the front of the museum. Choose Gold, Coral, Teal or Violet, pick an accessory and name the visitor. Offer editable names for Widget the dog and Pixel the bird. Use the chosen names in dialogue. Skip the pet greeting for other accessories.
+2. **Selection.** Frame the four 3D visitors against the front of the museum. Choose Gold, Coral, Teal or Violet, pick an accessory and name the visitor. Offer editable names for Widget the dog and Pixel the bird. Use the chosen names in dialogue. ChiB greets every accessory. Only the dog and bird use a pet name.
 3. **Arrival.** Place the visitor on the front steps. Let them walk through the doors to enter the atrium.
-4. **Welcome.** Give the visitor a moment to see the atrium. ChiB walks in with his coffee, waves and greets them. Push in for the conversation, then return to the overhead view.
+4. **Welcome.** Give the visitor a moment to see the atrium. ChiB walks in with his coffee, waves and greets them. Push in for the [welcome and accessory greeting](assets/reference/museum/atrium.md), then return to the overhead view. Visitors can [talk to ChiB](assets/reference/museum/atrium.md#talking-to-chib) throughout the museum.
 
 Keep the museum Afrocentric, whimsical and futuristic. Carry the sun motif, patterned gold and indigo trim, curved arches and turquoise light from the facade into the atrium. Keep the center clear so the visitor can cross the medallion and see the gallery entrances.
 
@@ -45,7 +45,7 @@ Show each cinematic fullscreen through the visitor’s eyes. Keep the visitor an
 
 ## The reveal
 
-The first visit to each room lights its own segment of the central sun medallion. Revisits leave progress unchanged. Visiting all five rooms unlocks the ending. No individual exhibit checklist is required.
+Each first visit earns one segment of the central sun medallion. On returning to the atrium, the new segment lights up with a subtle musical cue. Revisits leave progress unchanged. Visiting all five rooms unlocks the ending. No individual exhibit checklist is required.
 
 On the first return to the atrium after the fifth distinct visit, ChiB approaches for a close-up and looks back on the tour. If the visitor pressed the red button in The Laboratory, he adds a joke. He takes a sip of coffee.
 
