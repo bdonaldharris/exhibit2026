@@ -1,8 +1,12 @@
 # The Voice
 
-[Illustrated storyboard](The-Voice-Illustrated.mp4) · [Timed script](The-Voice.srt)
+[Animated entrance](The-Voice.mp4) · [Captions](The-Voice.srt) · [Isolated narration](ChiB-The-Voice.wav) · [Illustrated storyboard](The-Voice-Illustrated.mp4)
 
-This approved 12-second storyboard uses captioned stills. Continuous animation and voice recording remain open.
+Play the approved 12-second cinematic fullscreen on the first visit. Visitors can skip directly to the interactive side view. Open that view immediately on return visits.
+
+The 1080p, 24 fps MP4 includes ChiB’s narration, pen strokes, typewriter keys, a recording cue and musical accents. Use the SRT for optional captions. The WAV contains ChiB’s isolated narration for editing. Lip sync is approximate.
+
+The silent storyboard and five illustrations remain the visual references for this room.
 
 ![Follow ChiB into The Voice](01-entrance.png)
 
