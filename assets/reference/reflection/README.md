@@ -120,7 +120,9 @@ Let the visitor explore at their own pace. Wait for them to interact with the di
 
 ### Personal reflection video
 
-Allow approximately two to three minutes for B Donald to reflect on what the year meant to him and thank the visitor. Develop the script separately in conversation with B Donald. The script and recording are pending.
+Play [B Donald’s approved reflection](Exhibit-2026-The-Reflection.mp4) fullscreen from the beginning, with sound. The [transcript](transcript.md) preserves the written names. ChiB is pronounced “Chee-B” and Domeniek is pronounced “du-mah-NEEK.”
+
+The film runs about 3 minutes 4 seconds. After “And this was my 2026,” keep the picture up for the silent closing shot. B Donald walks around the table, sits down, sets down his mug and watches the sunset. Wait for the fade to black before returning to gameplay. **Watch Again** replays the entire film, including that final shot.
 
 ## ChiB’s farewell
 
