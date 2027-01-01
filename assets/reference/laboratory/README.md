@@ -1,6 +1,6 @@
 # The Laboratory
 
-[Illustrated storyboard](The-Laboratory-Illustrated.mp4) · [Timed script](The-Laboratory.srt)
+[Animated entrance](The-Laboratory.mp4) · [Captions](The-Laboratory.srt) · [Isolated narration](ChiB-The-Laboratory.wav) · [Illustrated storyboard](The-Laboratory-Illustrated.mp4)
 
 ChiB leads the visitor past the Builder Garage workbench and the TestBed book scanner to ThingAmaJig’s twin experiment chambers. The books are a nod to the reading-list API used to test Builder Garage in a separate project.
 
@@ -311,4 +311,10 @@ Follow the [museum-wide link convention](../../../EXPERIENCE.md#external-explora
 
 ## Production notes
 
-The approved 12-second storyboard uses silent, captioned stills. Continuous animation, recorded narration and interactive gameplay are pending. Keep the coffee in ChiB’s right hand and cut to the full gallery before his left finger touches the button.
+Play the approved 12-second cinematic fullscreen on the first visit. Visitors can skip directly to the interactive side view. Open that view immediately on return visits.
+
+The 1080p, 24 fps MP4 includes ChiB’s narration, footsteps, workbench sounds and a scanner cue. Use the SRT for optional captions and the WAV for isolated narration. Lip sync is approximate.
+
+ChiB holds his coffee in his right hand while his left index finger hovers above the red button. Cut to the wide gallery view before he touches it. Keep the final reveal silent and leave the button unpressed.
+
+The silent storyboard and original illustrations remain the visual references. Interactive gameplay is pending.
