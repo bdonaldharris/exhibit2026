@@ -1,6 +1,6 @@
 # The Evolution
 
-[Illustrated storyboard](The-Evolution-Illustrated.mp4) · [Timed script](The-Evolution.srt)
+[Animated entrance](The-Evolution.mp4) · [Captions](The-Evolution.srt) · [Isolated narration](ChiB-The-Evolution.wav) · [Illustrated storyboard](The-Evolution-Illustrated.mp4)
 
 ChiB leads the visitor into a glass conservatory. Follow the light from the amber tree on the BuildTrace workbench to the turquoise roots of the HindSite baobab.
 
@@ -20,7 +20,13 @@ ChiB leads the visitor into a glass conservatory. Follow the light from the ambe
 
 ## Production notes
 
-The approved 12-second storyboard uses silent, captioned stills. Continuous animation and recorded narration are pending. ChiB holds the cup in his left hand in the BuildTrace shot and in his right in the surrounding shots. Keep it in his right hand when animating the sequence.
+Play the approved 12-second cinematic fullscreen on the first visit. Visitors can skip directly to the interactive side view. Open that view immediately on return visits.
+
+The 1080p, 24 fps MP4 includes ChiB’s narration, footsteps and musical accents. Use the SRT for optional captions and the WAV for isolated narration. Lip sync is approximate.
+
+Pronounce **HindSite** exactly like **hindsight** (HINE-site). For speech generation, use “Meet hindsight.” Keep “Meet HindSite.” in captions and on screen.
+
+The silent storyboard and original illustrations remain the visual references. The animated BuildTrace shot corrects the cup placement so ChiB holds it in his right hand throughout.
 
 ## Interactive exhibit dialogue
 
