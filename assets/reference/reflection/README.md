@@ -1,6 +1,6 @@
 # The Reflection
 
-[Illustrated storyboard](The-Reflection-Illustrated.mp4) · [Proposed sound cues](The-Reflection.srt) · [Environment concept](../museum/elevator-observatory.png)
+[Animated reveal](Hidden-Elevator-Reveal.mp4) · [Sound captions](The-Reflection.srt) · [Score](Elevator-Score.wav) · [Effects](Elevator-Effects.wav) · [Illustrated storyboard](The-Reflection-Illustrated.mp4) · [Environment concept](../museum/elevator-observatory.png)
 
 ## Before the cut · interactive atrium
 
@@ -36,15 +36,19 @@
 
 Cut to the visitor’s view. All preceding dialogue belongs to gameplay and falls outside the 18-second reveal.
 
-## Elevator reveal · silent illustrated storyboard
+## Elevator reveal · animated cinematic
 
-The MP4 uses stills and a closing fade. The SRT is a proposed sound cue track for a future mix. There is no recorded sound or spoken dialogue in the reveal. Keep the visitor and all companions out of frame.
+Play the 18-second reveal fullscreen after ChiB’s last line. The 1080p, 24 fps web playback copy includes music and sound effects. Offer the SRT as optional sound captions. The separate WAV tracks are for editing only.
 
-| Time | Shot | Direction for animation |
+The camera takes the visitor’s perspective. The visitor and companions stay out of frame. There is no spoken dialogue. After the fade, return to interactive play in the observatory. The visitor starts B Donald’s reflection separately at the display.
+
+The original illustrated storyboard remains available as a silent timing reference.
+
+| Time | Shot | On screen |
 | --- | --- | --- |
 | 0–2.50 s | [Medallion](01-medallion.png) | Look down. All five completed segments pulse together. A low rumble begins. |
 | 2.50–5.25 s | [Hidden lift](02-hidden-lift.png) | The floor slides apart. The cylindrical glass elevator rises through warm light. |
-| 5.25–8.25 s | [Invitation](03-invitation.png) | The doors open. ChiB gestures with his left hand, coffee in his right. Move forward through the doors. |
+| 5.25–8.25 s | [Invitation](03-invitation.png) | The doors are already open as the chime sounds. ChiB gestures with his left hand, coffee in his right. Move forward through the doors. |
 | 8.25–10.75 s | [Ascent](04-ascent.png) | Look down through the glass as the atrium recedes and the dome ribs pass by. |
 | 10.75–14 s | [Skyline](05-skyline.png) | Lift the gaze above the dome. Let the city fill the frame. |
 | 14–18 s | [Observatory](06-observatory.png) | Arrive at the rooftop. Keep the screen dark. Fade to black beginning at 16.75 s. |
