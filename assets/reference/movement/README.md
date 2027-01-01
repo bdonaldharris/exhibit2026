@@ -1,8 +1,12 @@
 # The Movement
 
-[Watch the illustrated storyboard](The-Movement-Illustrated.mp4) · [Timed script](The-Movement.srt)
+[Animated entrance](The-Movement.mp4) · [Captions](The-Movement.srt) · [Isolated narration](ChiB-The-Movement.wav) · [Illustrated storyboard](The-Movement-Illustrated.mp4)
 
-The approved visual reference for ChiB’s cinematic appearances is a 12-second silent sequence of stills with captions. Continuous animation and recorded narration are pending. The portraits are illustrative placeholders.
+Play the approved 12-second cinematic fullscreen on the first visit. Let the visitor skip directly to the interactive side view. Open that view immediately on return visits.
+
+The 1080p, 24 fps MP4 includes ChiB’s narration, footsteps and musical accents. Use the SRT for optional captions. The WAV contains the same narration in isolation for editing. Lip sync is approximate.
+
+The silent storyboard and illustrations remain the visual reference for ChiB’s cinematic appearances. The portraits are illustrative placeholders.
 
 ![ChiB leads the visitor through the gallery arch](01-entrance.png)
 
