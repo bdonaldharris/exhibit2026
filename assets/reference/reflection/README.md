@@ -4,11 +4,37 @@
 
 ## Before the cut · interactive atrium
 
-On the first return after visiting all five rooms, push in on ChiB. He takes a sip of coffee, looks up at the visitor and smiles.
+*Trigger on the first return to the atrium after visiting all five distinct rooms, in any order. The music softens. ChiB walks toward the visitor. The camera slowly pushes in.*
+
+> Well, {visitorName}, looks like you've made your way through all five rooms.
+>
+> We've covered quite a bit of ground, haven't we?
+
+*ChiB looks around the atrium.*
+
+> The people.
+>
+> The conversations.
+>
+> The ideas.
+>
+> The challenges.
+>
+> The experiments.
+
+*ChiB looks back at the visitor.*
+
+> And somehow, we managed to get through all of that without breaking anything.
+
+*Only if the visitor pressed the red button in [The Laboratory](../laboratory/README.md), ChiB glances toward the lab and adds this line.*
+
+> Well… nothing permanent.
+
+*For everyone, ChiB takes a sip of coffee.*
 
 > Well… there’s one more thing I want to show you.
 
-Cut to the visitor’s view. The line belongs to gameplay and falls outside the 18-second reveal.
+Cut to the visitor’s view. All preceding dialogue belongs to gameplay and falls outside the 18-second reveal.
 
 ## Elevator reveal · silent illustrated storyboard
 
@@ -27,4 +53,166 @@ The MP4 uses stills and a closing fade. The SRT is a proposed sound cue track fo
 
 ## After the fade · interactive observatory
 
-Restore the selected visitor and accessory in 3D. ChiB stands beside the display. He introduces B Donald, the lights dim and the separate prerecorded avatar reflection takes over fullscreen.
+*Fade into interactive 3D gameplay. Restore the selected visitor and accessory. ChiB stands beside the panoramic window, looking out over the city. For a few seconds, he says nothing.*
+
+> Pretty incredible view, isn't it?
+
+*ChiB takes a sip of coffee.*
+
+> I come up here sometimes.
+>
+> It's quiet.
+>
+> Gives me a little time to think.
+
+*He turns toward the visitor.*
+
+> You've spent a lot of time listening to me tell you about B Donald.
+>
+> And, if we're being honest, I've had a little fun at his expense along the way.
+
+*ChiB smiles.*
+
+> But there's only so much I can tell you about what this year meant to him.
+>
+> I think you should hear that directly from the man himself.
+
+*ChiB gestures toward the large display.*
+
+> Whenever you're ready, {visitorName}.
+
+### Optional observatory interactions
+
+Let the visitor explore at their own pace. Wait for them to interact with the display before starting the introduction.
+
+| Interaction | ChiB's response |
+| --- | --- |
+| Panoramic window | “Sometimes you have to step away from the work to appreciate how far you've come.” |
+| Futuristic city | “Somewhere out there, somebody's getting ready to build something incredible.” |
+| Waterfalls | “I could sit here and listen to that all day.” |
+| Sofa | “Go ahead. Make yourself comfortable. You've earned it.” |
+| ChiB | “I'm glad you came along, {visitorName}.” |
+| Elevator | “We can head back downstairs whenever you're ready.” |
+
+### Introducing B Donald
+
+*The visitor interacts with the large display. ChiB walks toward the screen. The room lights dim.*
+
+> Ladies and gentlemen…
+
+*ChiB pauses and looks at the visitor.*
+
+> Well, technically, it's just the two of us.
+
+*He straightens his jacket.*
+
+> My creator.
+>
+> My considerably taller counterpart.
+>
+> And the reason I have an unlimited supply of coffee.
+
+*ChiB steps aside.*
+
+> B Donald Harris.
+
+*The display illuminates. Transition to B Donald’s separate fullscreen avatar video.*
+
+### Personal reflection video
+
+Allow approximately two to three minutes for B Donald to reflect on what the year meant to him and thank the visitor. Develop the script separately in conversation with B Donald. The script and recording are pending.
+
+## ChiB’s farewell
+
+*When the video ends, fade back into the observatory. The lights gradually return. The sun has settled a little farther below the horizon. The city lights are beginning to illuminate. ChiB stands beside the visitor.*
+
+> Well…
+
+*He smiles.*
+
+> That's my guy.
+
+*ChiB looks toward the city.*
+
+> You know, when we started this little adventure, I was supposed to show you everything B Donald did in 2026.
+>
+> But I hope you saw something else along the way.
+>
+> Somebody who's still learning.
+>
+> Still figuring things out.
+>
+> Still making mistakes.
+>
+> Still dreaming.
+>
+> Still building.
+
+*ChiB turns toward the visitor. The camera slowly pushes in.*
+
+> And that brings me to you, {visitorName}.
+>
+> What's that thing you've been wanting to build?
+>
+> That idea you keep coming back to?
+>
+> That conversation you've been meaning to have?
+>
+> That first step you've been waiting to take?
+
+*ChiB pauses.*
+
+> Maybe it's time.
+
+*He raises his coffee cup toward the visitor.*
+
+> Thank you for spending a little time with us.
+>
+> It's been a pleasure being your tour guide.
+
+### Companion farewell
+
+*Use the name supplied by the visitor. For any other accessory, skip directly to the final words.*
+
+| Companion | ChiB's response |
+| --- | --- |
+| Dog | “And you too, {petName}. You've been a very good friend.” |
+| Bird | “Take care of {visitorName} for me, {petName}.” |
+
+### Final words
+
+*ChiB smiles.*
+
+> Until next time…
+>
+> Keep building.
+
+*Pull back to show ChiB and the visitor standing side by side overlooking the city. Echo the [opening splash](../splash/README.md), where ChiB welcomed the visitor into the museum. This time they share the view.*
+
+## End-of-experience screen
+
+**EXHIBIT 2026**
+
+**Thank you for being part of the journey.**
+
+| Option | Action |
+| --- | --- |
+| Continue Exploring | Return control to the visitor in the observatory. |
+| Watch Again | Replay B Donald's reflection. |
+| Connect with B Donald ↗ | Open B Donald's personal website in a new tab using the [museum-wide link convention](../../../EXPERIENCE.md#external-exploration). |
+| Share Exhibit 2026 | Share or copy the museum URL. |
+| Return to Title | Return to the splash screen. |
+
+## Final Easter egg · A second cup
+
+*After the visitor selects **Continue Exploring** and interacts with ChiB again, he looks surprised.*
+
+> Oh! You're still here?
+>
+> Wonderful!
+
+*He reaches into his backpack and produces a second cup of coffee.*
+
+> I was hoping you'd stay a little longer.
+
+*ChiB offers the visitor the cup. Hold the closing shot of the two of them side by side overlooking the skyline, two cups of coffee in view. No further dialogue.*

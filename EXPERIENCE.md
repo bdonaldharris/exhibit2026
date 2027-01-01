@@ -47,13 +47,13 @@ Show each cinematic fullscreen through the visitor’s eyes. Keep the visitor an
 
 The first visit to each room lights its own segment of the central sun medallion. Revisits leave progress unchanged. Visiting all five rooms unlocks the ending. No individual exhibit checklist is required.
 
-On the first return to the atrium after the fifth distinct visit, ChiB stops for a close-up. He takes a sip of coffee.
+On the first return to the atrium after the fifth distinct visit, ChiB approaches for a close-up and looks back on the tour. If the visitor pressed the red button in The Laboratory, he adds a joke. He takes a sip of coffee.
 
 > Well… there’s one more thing I want to show you.
 
 Play the 18-second first-person [elevator reveal](assets/reference/reflection/README.md). Look down as the five segments pulse. A low rumble begins. The medallion opens, a cylindrical glass elevator rises and golden light spills through its doors. ChiB gestures for the visitor to enter. Ascend through the dome and see the rooftop observatory at sunset. Fade to black.
 
-Use the [concept board](assets/reference/museum/elevator-observatory.png) for the environment. Frame the finished sequence in first person. Fade back into the interactive 3D observatory with ChiB beside the display. He introduces B Donald’s avatar and the lights dim. A separate fullscreen video recaps what B Donald learned across the year and thanks the visitor.
+Use the [concept board](assets/reference/museum/elevator-observatory.png) for the environment. Frame the finished sequence in first person. Fade back into the interactive 3D observatory with ChiB beside the panoramic window. Let the visitor explore. When they interact with the display, ChiB introduces B Donald and the lights dim. A separate fullscreen video recaps what B Donald learned across the year and thanks the visitor. After [ChiB’s farewell](assets/reference/reflection/README.md#chibs-farewell), offer the visitor the choice to stay, replay the video, connect, share or return to the title.
 
 ## Visual references
 
