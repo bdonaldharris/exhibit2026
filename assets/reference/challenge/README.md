@@ -1,6 +1,6 @@
 # The Challenge
 
-[Illustrated storyboard](The-Challenge-Illustrated.mp4) · [Timed script](The-Challenge.srt)
+[Animated entrance](The-Challenge.mp4) · [Captions](The-Challenge.srt) · [Isolated narration](ChiB-The-Challenge.wav) · [Illustrated storyboard](The-Challenge-Illustrated.mp4)
 
 ChiB follows a golden thread from the /dev/color tapestry to a table overlooking Seattle. Four chairs represent B Donald’s team at the Higher Endeavor AI Datathon. The holographic campus represents the postsecondary education data they explored.
 
@@ -20,7 +20,11 @@ ChiB follows a golden thread from the /dev/color tapestry to a table overlooking
 
 ## Production notes
 
-The approved 12-second storyboard uses silent, captioned stills. Continuous animation and recorded narration are pending. Keep the camera in the visitor’s perspective and ChiB’s coffee in his right hand. The tapestry figures and charts are illustrative.
+Play the approved 12-second cinematic fullscreen on the first visit. Visitors can skip directly to the interactive side view. Open that view immediately on return visits.
+
+The 1080p, 24 fps MP4 includes ChiB’s narration, footsteps, percussion and a musical cue that follows the golden thread. Use the SRT for optional captions and the WAV for isolated narration. Lip sync is approximate.
+
+The silent storyboard and original illustrations remain the visual references. Keep the camera in the visitor’s perspective and ChiB’s coffee in his right hand. The tapestry figures and charts are illustrative.
 
 ## Interactive exhibit dialogue
 
